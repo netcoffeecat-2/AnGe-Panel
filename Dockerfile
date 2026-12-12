@@ -9,7 +9,8 @@ WORKDIR /app
 
 COPY ./docker/entrypoint.sh /entrypoint.sh
 
-EXPOSE 3005
+ENV ANGE_PORT=3000
+EXPOSE 3000
 
 RUN set -eu; \
     apk add --no-cache bash ca-certificates curl su-exec tar tzdata; \
